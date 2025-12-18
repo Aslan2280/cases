@@ -1,0 +1,78 @@
+{
+  "wd1766086762875146": {
+    "id": "wd1766086762875146",
+    "user_id": 6539341659,
+    "item": {
+      "name": "🛡️ Необычный щит",
+      "rarity": "uncommon",
+      "id": "shield_uncommon",
+      "item_id": "item_1766086749.454778_3678",
+      "received_at": "2025-12-18T22:39:09.454778",
+      "chance": 30.0,
+      "original_id": "shield_uncommon"
+    },
+    "contact_info": "@propepka",
+    "status": "approved",
+    "created_at": "2025-12-18T22:39:22.875519",
+    "processed_at": "2025-12-18T22:43:38.849472",
+    "admin_id": 6539341659,
+    "notes": "Заявка одобрена"
+  },
+  "wd1766086863157243": {
+    "id": "wd1766086863157243",
+    "user_id": 6539341659,
+    "item": {
+      "name": "🗡️ Необычный меч",
+      "rarity": "uncommon",
+      "id": "sword_uncommon",
+      "item_id": "item_1766085903.573844_7596",
+      "received_at": "2025-12-18T22:25:03.573844",
+      "chance": 35.0,
+      "original_id": "sword_uncommon"
+    },
+    "contact_info": "@propepka",
+    "status": "approved",
+    "created_at": "2025-12-18T22:25:32.220397",
+    "processed_at": "2025-12-18T22:43:17.316158",
+    "admin_id": 6539341659,
+    "notes": "Заявка одобрена"
+  },
+  "wd1766086863157753": {
+    "id": "wd1766086863157753",
+    "user_id": 6539341659,
+    "item": {
+      "name": "🗡️ Необычный меч",
+      "rarity": "uncommon",
+      "id": "sword_uncommon",
+      "item_id": "item_1766085903.573844_7596",
+      "received_at": "2025-12-18T22:25:03.573844",
+      "chance": 35.0,
+      "original_id": "sword_uncommon"
+    },
+    "contact_info": "@propepka",
+    "status": "approved",
+    "created_at": "2025-12-18T22:28:42.098121",
+    "processed_at": "2025-12-18T22:42:39.973732",
+    "admin_id": 6539341659,
+    "notes": "Заявка одобрена"
+  },
+  "wd1766087971518259": {
+    "id": "wd1766087971518259",
+    "user_id": 6539341659,
+    "item": {
+      "name": "🗡️ Необычный меч",
+      "rarity": "uncommon",
+      "id": "sword_uncommon",
+      "item_id": "item_1766086744.375527_9754",
+      "received_at": "2025-12-18T22:39:04.375527",
+      "chance": 35.0,
+      "original_id": "sword_uncommon"
+    },
+    "contact_info": "@propepka",
+    "status": "pending",
+    "created_at": "2025-12-18T22:59:31.518163",
+    "processed_at": null,
+    "admin_id": null,
+    "notes": ""
+  }
+}

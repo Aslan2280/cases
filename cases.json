@@ -1,0 +1,85 @@
+{
+  "common_case": {
+    "name": "📦 Обычный кейс",
+    "description": "Содержит обычные предметы",
+    "price": 5000,
+    "items": [
+      {
+        "id": "1k_money",
+        "name": "1к mDrops",
+        "rarity": "common",
+        "chance": 40.0
+      },
+      {
+        "id": "2.5k_money",
+        "name": "2.5к mDrops",
+        "rarity": "common",
+        "chance": 35.0
+      },
+      {
+        "id": "5k_money",
+        "name": "5к mDrops",
+        "rarity": "common",
+        "chance": 15.0
+      },
+      {
+        "id": "7k_money",
+        "name": "7к mDrops",
+        "rarity": "common",
+        "chance": 9.5
+      },
+      {
+        "id": "10k_money",
+        "name": "10к mDrops",
+        "rarity": "common",
+        "chance": 0.5
+      }
+    ]
+  },
+  "premium_case": {
+    "name": "🎁 Премиум кейс",
+    "description": "Шанс получить редкие предметы!",
+    "price": 50000,
+    "items": [
+      {
+        "id": "25k_money",
+        "name": "25к mDrops",
+        "rarity": "uncommon",
+        "chance": 35.0
+      },
+      {
+        "id": "35k_money",
+        "name": "35к mDrops",
+        "rarity": "uncommon",
+        "chance": 30.0
+      },
+      {
+        "id": "45k_money",
+        "name": "45к mDrops",
+        "rarity": "rare",
+        "chance": 20.0
+      },
+      {
+        "id": "75k_money",
+        "name": "75к mDrops",
+        "rarity": "rare",
+        "chance": 10.0
+      },
+      {
+        "id": "100k_money",
+        "name": "100k mDrops",
+        "rarity": "epic",
+        "chance": 4.5
+      },
+      {
+        "id": "150k_money",
+        "name": "150к mDrops",
+        "rarity": "legendary",
+        "chance": 0.5
+      }
+    ]
+  }
+  
+    
+  
+}
